@@ -1,7 +1,7 @@
 # Multi-Mode Pinching Antenna Systems: Mode Selection or Mode Combining? 
 
-This repository provides the MATLAB implementation of multi-mode pinching-antenna systems (PASS) and reproduces the simulation results in paper **Multi-Mode Pinching-Antenna Systems: Mode Selection or Mode Combining?** 
-[[arXiv Preprint](https://arxiv.org/abs/2603.08472)] 
+This repository provides the MATLAB implementation of multi-mode pinching-antenna systems (PASS) and reproduces the simulation results in paper **Multi-Mode Pinching-Antenna Systems: Mode Selection or Mode Combining?** published in IEEE Wireless Communications Letter
+[[Paper](https://ieeexplore.ieee.org/abstract/document/11593823)].
 
 
 
@@ -58,9 +58,7 @@ By running [M_PASS_PSO_KPBF_vs_N.m](./M_PASS_PSO_KPBF_vs_N.m) you will get
 ## ❤️ Citation
 If you find this work useful for your research, please consider citing: 
 
-X. Xu, X. Mu, Y. Liu, and A. Nallanathan,
-“Multi-Mode Pinching-Antenna Systems: Mode Selection or Mode Combining?”
-arXiv:2603.08472, 2026.
+X. Xu, X. Mu, Y. Liu, and A. Nallanathan, “Multi-Mode Pinching-Antenna Systems: Mode Selection or Mode Combining?” \textit{IEEE Wireless Commun. Lett.}, vol. 15, pp. 4015-4019, 2026, doi: 10.1109/LWC.2026.3709510.
 
 ## 📄 Related Work
 The fundamental concept and detailed physic model of multi-mode PASS can be found in paper ``Multi-Mode Pinching Antenna Systems Enabled Multi-User Communications'' [[arXiv Preprint](https://arxiv.org/abs/2601.20780)]. In this previous work, the PAs are divided into two groups for fixed mode selection. 
